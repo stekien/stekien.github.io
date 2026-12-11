@@ -1,33 +1,243 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stefan Kienle Webpage</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Stefan Kienle — Researcher in Bayesian inference, probabilistic modeling, machine learning, and computational finance.">
+  <title>Stefan Kienle</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      const saved = localStorage.getItem("theme");
+      if (saved === "light" || saved === "dark") {
+        document.documentElement.setAttribute("data-theme", saved);
+      }
+    })();
+  </script>
 </head>
 <body>
-    <h1>Stefan Kienle</h1>
-    <p>Mathematics, Statistics, Machine Learning & Finance.</p>
+  <div class="page">
+    <nav class="topbar" aria-label="Section navigation">
+      <div class="nav-links">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+      </div>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme" title="Toggle theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+        </svg>
+      </button>
+    </nav>
 
-    <h2>About</h2>
-    <p>
-        I am a mathematician interested in Bayesian inference,
-        machine learning, statistical modelling and computational finance.
-    </p>
+    <header class="hero">
+      <p class="hero-eyebrow">Mathematics · Statistics · Machine Learning</p>
+      <h1>Stefan Kienle</h1>
+      <p class="hero-affiliation">
+        Independent Researcher (Visiting Guest), Center for Computational Mathematics, Flatiron Institute
+      </p>
+      <p class="hero-bio">
+        Mathematician working on Bayesian inference, probabilistic programming, statistical machine learning,
+        and computational finance.
+      </p>
+      <div class="profile-links">
+        <a class="link-pill" href="https://github.com/stekien" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.03 11.03 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+          </svg>
+          GitHub
+        </a>
+        <a class="link-pill" href="https://orcid.org/0009-0007-4986-2962" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zM7.37 5.58a1.12 1.12 0 1 1 0 2.24 1.12 1.12 0 0 1 0-2.24zM6.45 9.1h1.84v9.3H6.45V9.1zm4.1 0h3.62c3.27 0 5.09 2.13 5.09 4.65 0 2.66-1.92 4.65-5.11 4.65h-3.6V9.1zm1.84 1.57v6.16h1.69c2.26 0 3.31-1.33 3.31-3.08 0-1.76-1.08-3.08-3.31-3.08h-1.69z"/>
+          </svg>
+          ORCID
+        </a>
+        <a class="link-pill" href="https://www.linkedin.com/in/stefan-kienle-frm-4b4659171" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/>
+          </svg>
+          LinkedIn
+        </a>
+      </div>
+    </header>
 
-    <h2>Research & Projects</h2>
-    <ul>
-        <li>Bayesian inference and Prior-Data Fitted Networks</li>
-        <li>Statistical learning and probabilistic modelling</li>
-        <li>Computational physics and machine learning</li>
-    </ul>
+    <main>
+      <section id="research">
+        <h2 class="section-heading">Research Interests</h2>
+        <ul class="interest-grid">
+          <li class="interest-item">Bayesian Statistics &amp; Probabilistic Modeling</li>
+          <li class="interest-item">Prior-Data Fitted Networks (PFNs)</li>
+          <li class="interest-item">Causal Inference</li>
+          <li class="interest-item">Transformer Networks</li>
+          <li class="interest-item">Local AI Agents</li>
+          <li class="interest-item">Computational Physics &amp; Finance</li>
+        </ul>
+      </section>
 
-    <h2>Links</h2>
-    <ul>
-        <li><a href="https://github.com/stekien">GitHub</a></li>
-        <li><a href="https://orcid.org/0009-0007-4986-2962">ORCID</a></li>
-        <li><a href="mailto:YOUR-EMAIL">Email</a></li>
-    </ul>
+      <section id="publications">
+        <h2 class="section-heading">Publications</h2>
+        <ul class="pub-list">
+          <li class="pub-card">
+            <p class="pub-title">
+              <a href="https://quantum-journal.org/papers/q-2025-03-26-1675/" target="_blank" rel="noopener noreferrer">
+                Transformer neural networks and quantum simulators: a hybrid approach for simulating strongly correlated systems
+              </a>
+            </p>
+            <p class="pub-authors">
+              H. Lange, G. Bornet, G. Emperauger, C. Chen, T. Lahaye, <strong>S. Kienle</strong>, A. Browaeys, A. Bohrdt
+            </p>
+            <p class="pub-meta">
+              <span class="pub-venue">Quantum 9, 1675 (2025)</span>
+              <a class="doi-badge" href="https://quantum-journal.org/papers/q-2025-03-26-1675/" target="_blank" rel="noopener noreferrer">Paper</a>
+              <a class="doi-badge" href="https://doi.org/10.22331/q-2025-03-26-1675" target="_blank" rel="noopener noreferrer">DOI</a>
+            </p>
+          </li>
+        </ul>
+
+        <div class="notes-sublist">
+          <p class="notes-label">Selected Technical &amp; Industry Notes</p>
+          <ul class="notes-items">
+            <li>
+              <a href="https://www.forrs.de/en/news/understanding-market-liquidity-1" target="_blank" rel="noopener noreferrer">Understanding Market Liquidity</a>
+              — <a href="https://www.forrs.de/en/news/forrs-sight-magazine-it-s-all-about-data" target="_blank" rel="noopener noreferrer">FORRSight Magazine</a> &amp; DKF Munich (with big xyt)
+            </li>
+            <li>
+              FRTB Standardised Approach:
+              <a href="https://www.forrs.de/en/news/frtb-standardised-approach-eur-equity-options" target="_blank" rel="noopener noreferrer">EUR Equity Options</a>
+              &middot;
+              <a href="https://www.forrs.de/en/news/frtb-standardised-approach-sovereign-bonds" target="_blank" rel="noopener noreferrer">Sovereign Bonds</a>
+              — FORRS &amp; TU Munich
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="experience">
+        <h2 class="section-heading">Experience</h2>
+        <ul class="entry-list">
+          <li class="entry">
+            <span class="entry-date">2026 – Present</span>
+            <div class="entry-body">
+              <p class="entry-role">Independent Researcher (Visiting Guest)</p>
+              <p class="entry-org">Center for Computational Mathematics, Flatiron Institute</p>
+              <p class="entry-detail">Probabilistic modeling in Stan and JAX; C++ development for Stan.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <span class="entry-date">2024 – 2026</span>
+            <div class="entry-body">
+              <p class="entry-role">Senior Consultant, Trading &amp; Risk</p>
+              <p class="entry-org">FORRS GmbH</p>
+              <p class="entry-detail">ML-based portfolio pricing, market-liquidity research, and market risk analytics.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <span class="entry-date">2022 – 2023</span>
+            <div class="entry-body">
+              <p class="entry-role">Graduate Trainee, Quantitative Risk Management</p>
+              <p class="entry-org">UniCredit Bank AG</p>
+              <p class="entry-detail">Credit risk modeling and model validation.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <span class="entry-date">2021 – 2022</span>
+            <div class="entry-body">
+              <p class="entry-role">Quantitative Analyst (Working Student)</p>
+              <p class="entry-org">Allianz Global Investors (risklab)</p>
+              <p class="entry-detail">Swaption pricing models.</p>
+            </div>
+          </li>
+          <li class="entry">
+            <span class="entry-date">2020 – 2021</span>
+            <div class="entry-body">
+              <p class="entry-role">Quantitative Analyst (Working Student)</p>
+              <p class="entry-org">Rating Service Unit</p>
+              <p class="entry-detail">Corporate entity relationship graph for a news-based credit-risk early warning system.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="education">
+        <h2 class="section-heading">Education</h2>
+        <ul class="entry-list">
+          <li class="entry">
+            <span class="entry-date">2020 – 2022</span>
+            <div class="entry-body">
+              <p class="entry-role">M.Sc. Mathematical Finance &amp; Actuarial Science</p>
+              <p class="entry-org">Technical University of Munich</p>
+              <p class="entry-detail">
+                Thesis: <a href="https://mediatum.ub.tum.de/1649708?show_id=1759621&amp;style=full_text" target="_blank" rel="noopener noreferrer"><em>Active Bayesian Causal Discovery for Gaussian Process Networks</em></a>
+              </p>
+            </div>
+          </li>
+          <li class="entry">
+            <span class="entry-date">2016 – 2020</span>
+            <div class="entry-body">
+              <p class="entry-role">B.Sc. Mathematical Finance</p>
+              <p class="entry-org">University of Konstanz</p>
+              <p class="entry-detail">
+                Thesis: <a href="https://kops.uni-konstanz.de/entities/publication/b6a4cb37-b9d3-4cb4-b4f0-a084630214fe" target="_blank" rel="noopener noreferrer"><em>Finite-Dimensional Optimal Control and Nonlinear Conjugate-Gradient Methods</em></a>
+              </p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section aria-label="Certifications and Computing">
+        <h2 class="section-heading">Credentials &amp; Computing</h2>
+        <div class="meta-grid">
+          <div class="meta-block">
+            <h3>Certifications</h3>
+            <p>
+              Financial Risk Manager (FRM), GARP (2024)<br>
+              Certificate in Risk and AI, GARP (2025)
+            </p>
+          </div>
+          <div class="meta-block">
+            <h3>Core Stack</h3>
+            <p>
+              Stan · JAX · PyTorch · Python · C++ · R · MATLAB · SQL
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Stefan Kienle</span>
+      <div class="footer-links">
+        <a href="https://github.com/stekien" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://orcid.org/0009-0007-4986-2962" target="_blank" rel="noopener noreferrer">ORCID</a>
+        <a href="https://www.linkedin.com/in/stefan-kienle-frm-4b4659171" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById("theme-toggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        const root = document.documentElement;
+        const current = root.getAttribute("data-theme");
+        const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        const isDark = current ? current === "dark" : prefersDark;
+        const next = isDark ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        localStorage.setItem("theme", next);
+      });
+    })();
+  </script>
 </body>
 </html>
